@@ -1,0 +1,91 @@
+:root {
+  color: #1f2937;
+  background: #f4f8f7;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 15% 20%, #d8f3dc 0%, #f4f8f7 48%, #e6f0ff 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-sider {
+  background: linear-gradient(180deg, #0b3c49 0%, #133f55 40%, #102a43 100%) !important;
+}
+
+.brand {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e8f4f8;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.app-content {
+  padding: 20px;
+}
+
+.metric-card,
+.panel-card {
+  border: 1px solid rgba(13, 92, 99, 0.12);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.success-card {
+  background: linear-gradient(145deg, #f0fff4, #ecfdf3);
+}
+
+.warning-card {
+  background: linear-gradient(145deg, #fff7ed, #fffbeb);
+}
+
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: radial-gradient(circle at 20% 20%, #d8f3dc 0%, #f4f8f7 42%, #edf6ff 100%);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 460px;
+  border-radius: 16px;
+  border: 1px solid rgba(13, 92, 99, 0.16);
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+}
+
+@media (max-width: 992px) {
+  .app-header {
+    height: auto;
+    padding: 12px;
+    gap: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .app-content {
+    padding: 12px;
+  }
+}
